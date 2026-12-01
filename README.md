@@ -17,3 +17,5 @@ Dashboard Screenshot
 Please refer to the dashboard screenshot uploaded in this repository.
 Project File
 Power BI dashboard file (.pbix) is available in this repository.
+Power BI Dashboard (.pbix): Available in the Raw Data folder.
+Dashboard Screenshot: Available in this repository.
